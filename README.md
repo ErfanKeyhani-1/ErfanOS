@@ -1,9 +1,7 @@
 # ErfanOS
 
 A small operating system built from scratch in x86 assembly. It boots from a
-1.44 MB floppy image into an interactive, navy-and-teal VGA terminal.
-
-![ErfanOS running in QEMU](docs/preview.png)
+1.44 MB floppy image.
 
 ## What works
 
